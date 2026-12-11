@@ -1,0 +1,150 @@
+        ul {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+        
+        ul li a {
+            text-decoration: none;
+            color: rgb(0, 0, 0);
+        }
+        
+        nav,
+        li a {
+            display: flex;
+            align-items: center;
+        }
+        
+        nav image {
+            width: 200px;
+            height: 150px;
+        }
+        
+        .section-home img {
+            width: 100%;
+            height: "60px";
+        }
+        
+        .banner {
+            width: 100%;
+            height: 10px;
+            object-fit: cover;
+        }
+        
+        nav,
+        ul {
+            justify-content: space-between;
+        }
+        
+        .about-section {
+            display: flex;
+            margin-top: 20px;
+        }
+        
+        .about-section div img {
+            width: 300px;
+            height: 200px;
+            border-radius: 20px;
+        }
+        
+        .about-section div {
+            justify-content: space-between;
+            padding: 20px;
+        }
+        
+        .about-section button {
+            width: 100px;
+            height: 40px;
+            background-color: black;
+            color: aliceblue;
+        }
+        
+        .about-section button:hover {
+            color: black;
+            background-color: cadetblue;
+        }
+        
+        footer {
+            width: 100%;
+            background-color: rgb(1, 1, 86);
+            color: aliceblue;
+        }
+        /*three column of the footer*/
+        
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            padding: 50px 60px;
+            /*it is used for the create the space between content and border of the div*/
+        }
+        /*first column*/
+        
+        .div1 {
+            width: 35%;
+            /*100% of footer me se 35 isko mila he*/
+        }
+        
+        .div1 h1 {
+            color: rgb(255, 255, 255);
+        }
+        
+        .div1 h1 span {
+            color: blue;
+        }
+        
+        .div1 p {
+            color: white;
+            line-height: 1.8;
+            /*it is used for the line height of that paragraph*/
+        }
+        /*second column*/
+        
+        .div2 {
+            width: 20%;
+            /*100% of footer me se 20 isko mila he*/
+        }
+        
+        .div2 ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            /*it is use for the remove the dot point*/
+        }
+        
+        .div2 li {
+            margin: 5px;
+            /*it is the create a space between the two cell or content also in li home, contact etc the space create*/
+        }
+        
+        .div2 a {
+            text-decoration: none;
+            /*it also used for the remove the underline*/
+            color: aliceblue;
+        }
+        /*third column*/
+        
+        .div3 {
+            width: 45%;
+            /*100% of footer me se 35 isko mila he*/
+        }
+        
+        .div3 p {
+            margin: 15px;
+            /*it is the create a space between the two cell or content also in li home, contact etc the space create*/
+        }
+        
+        .div3 a {
+            text-decoration: none;
+            /*it also used for the remove the underline*/
+            color: aliceblue;
+        }
+        /*copyrights*/
+        
+        .copyright {
+            border-top: 1px solid gray;
+            /*we use this top of the copyright text above create the 1px solid line gray color*/
+            text-align: center;
+            /*it was align in center*/
+            padding: 15px;
+        }
